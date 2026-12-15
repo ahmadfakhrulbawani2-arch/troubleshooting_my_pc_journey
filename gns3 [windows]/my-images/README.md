@@ -10,5 +10,6 @@ The reason I use other images is because lack of feature. So here's the list for
 - Mikrotik-Chr [here](./imgs/mikrotik-chr-7.24.6.gns3a)
 
 > [!NOTE]
-> You need the .img file for Mikrotik CHR Router OS
+> You need the .img file for Mikrotik CHR Router OS, you can use any of them like here: https://drive.google.com/file/d/1uztXyqvXNClr8QMizV5MJVc8uw3jUax3/view?usp=drive_link
 > The username for Mikrotik-CHR login is 'admin' and blank for password
+> Yea github cannot exceed 100MB
